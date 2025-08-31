@@ -1,0 +1,7 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0;height:100%}
+body{display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:#0b0f14;color:#eef1f5}
+main{text-align:center;padding:2rem 1.5rem;max-width:720px}
+h1{font-weight:700;letter-spacing:.5px;margin:0 0 .25rem 0}
+.subtitle{opacity:.85;margin:.25rem 0 2rem 0}
+#startBtn{font-size:1.1rem;padding:.9rem 1.25rem;border:0;border-radius:.5rem;cursor:pointer;background:#eef1f5;color:#0b0f14}
+#startBtn:active{transform:translateY(1px)}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA — Intro</title>
+  <link rel="preload" as="audio" href="assets/intro.m4a" type="audio/mp4" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+</head>
+<body>
+  <main>
+    <h1>Welcome to NOVA</h1>
+    <p class="subtitle">Your purpose starts here.</p>
+
+    <!-- The Start button only shows if autoplay is blocked -->
+    <button id="startBtn" hidden>Start</button>
+
+    <!-- Hidden audio tag controlled by script.js -->
+    <audio id="introAudio"
+           src="assets/intro.m4a"
+           preload="auto"
+           playsinline
+           webkit-playsinline>
+    </audio>
+
+    <noscript>
+      Please enable JavaScript to hear the introduction.
+    </noscript>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
